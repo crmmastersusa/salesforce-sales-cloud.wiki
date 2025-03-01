@@ -28,7 +28,7 @@
 <h3 dir="ltr" style="text-align: justify;"><span>Telephony Integration</span></h3>
 <p style="text-align: justify;" dir="ltr"><span>No extra juggling phone calls and structures. This seamless integration could allow sellers to manage calls successfully inside Salesforce, doing away with verbal exchange barriers and developing an easy workflow.</span></p>
 <p style="text-align: justify;" dir="ltr"><span></span></p>
-<p dir="ltr"><span><img src="https://crm-masters.com/wp-content/uploads/2024/05/blogs-banner-46.webp" border="0" alt="" width="500" height="286" style="display: block; margin-left: auto; margin-right: auto;"></span></p>
+<p dir="ltr"><span><img src="https://crm-masters.com/wp-content/uploads/2022/09/top-5-salesforce-integrations.jpg" border="0" alt="" width="500" height="286" style="display: block; margin-left: auto; margin-right: auto;"></span></p>
 <p dir="ltr"><span></span></p>
 <h3 dir="ltr" style="text-align: justify;"><span>Mobile Support</span></h3>
 <p style="text-align: justify;" dir="ltr"><span>With full-featured cellular get entry, retailers can manage inquiries and instances on the go, making sure uninterrupted service and customer delight. This feature is vital for current businesses that require flexibility and agility in their service delivery.</span></p>
